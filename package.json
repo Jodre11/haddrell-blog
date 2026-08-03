@@ -32,20 +32,20 @@
     "fast-xml-parser": "^5.7.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
+    "@astrojs/check": "^0.9.10",
     "@eslint/js": "^10.0.1",
     "@types/markdown-it": "^14.1.2",
     "@types/sanitize-html": "^2.16.1",
-    "astro-pagefind": "^2.0.0",
-    "eslint": "^10.4.0",
+    "astro-pagefind": "^2.0.1",
+    "eslint": "^10.8.0",
     "eslint-plugin-astro": "^1.7.0",
     "pa11y-ci": "^4.1.1",
     "pagefind": "^1.5.2",
     "schema-dts": "^2.0.0",
     "serve": "^14.2.6",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.59.4",
-    "vitest": "^4.1.7",
-    "wait-on": "^9.0.10"
+    "typescript-eslint": "^8.65.0",
+    "vitest": "^4.1.10",
+    "wait-on": "^9.1.0"
   }
 }
